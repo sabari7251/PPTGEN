@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-pptx
+openrouter
+python-dotenv
+pydantic
